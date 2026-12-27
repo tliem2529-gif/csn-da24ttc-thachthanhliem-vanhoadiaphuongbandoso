@@ -1,0 +1,7 @@
+.hero h1,
+.section-heading h2,
+.page-title,
+.category-tile strong,
+.service-card__body h3 {
+  font-family: Arial, 'Helvetica Neue', sans-serif;
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+  <title id="title">Minh họa nhóm đặc sản địa phương</title><desc id="desc">Hình minh họa hộp quà đặc sản, không phải ảnh sản phẩm thật.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff0df"/><stop offset="1" stop-color="#f1c49b"/></linearGradient></defs>
+  <rect width="1000" height="520" fill="url(#bg)"/><circle cx="790" cy="90" r="180" fill="#fff" opacity=".25"/>
+  <path d="M315 220h370v220H315Z" fill="#fffaf2" stroke="#9d643e" stroke-width="16"/><path d="M285 184h430v75H285Z" fill="#d98752" stroke="#9d643e" stroke-width="16"/>
+  <path d="M500 185v255m-1-2c-113-34-91-121 0-103m0 103c113-34 91-121 0-103" fill="none" stroke="#9d643e" stroke-width="17" stroke-linecap="round"/>
+  <text x="54" y="458" fill="#71472f" font-family="Arial,sans-serif" font-size="35" font-weight="700">ĐẶC SẢN ĐỊA PHƯƠNG</text><text x="54" y="493" fill="#71472f" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">ẢNH MINH HỌA · DỮ LIỆU DEMO</text>
+</svg>

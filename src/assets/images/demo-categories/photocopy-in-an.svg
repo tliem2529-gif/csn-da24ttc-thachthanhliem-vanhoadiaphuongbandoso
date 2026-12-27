@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+  <title id="title">Minh họa nhóm photocopy và in ấn</title><desc id="desc">Hình minh họa máy in, không phải ảnh cơ sở thật.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e8eafb"/><stop offset="1" stop-color="#b9c3ed"/></linearGradient></defs>
+  <rect width="1000" height="520" fill="url(#bg)"/><circle cx="790" cy="90" r="180" fill="#fff" opacity=".25"/>
+  <path d="M390 110h220v105H390Zm-64 110h350a42 42 0 0 1 42 42v122H336V262a42 42 0 0 1 42-42Z" fill="#fff" stroke="#555f99" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M408 322h185v110H408Zm235-68h27" fill="none" stroke="#8995ce" stroke-width="16"/><circle cx="650" cy="270" r="10" fill="#e47b5c"/>
+  <text x="54" y="458" fill="#414b7c" font-family="Arial,sans-serif" font-size="35" font-weight="700">PHOTOCOPY · IN ẤN</text><text x="54" y="493" fill="#414b7c" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">ẢNH MINH HỌA · DỮ LIỆU DEMO</text>
+</svg>

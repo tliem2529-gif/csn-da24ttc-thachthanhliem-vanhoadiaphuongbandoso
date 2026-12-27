@@ -1,0 +1,8 @@
+<?php
+require_once __DIR__ . '/../includes/auth.php';
+$counts = db()->query("SELECT COUNT(*) AS total, SUM(status='published') AS published, SUM(status='draft') AS draft, SUM(status='inactive') AS inactive FROM co_so_dich_vu")->fetch();
+$categoryCount = (int)db()->query('SELECT COUNT(*) FROM danh_muc_dich_vu')->fetchColumn();
+$userCount = (int)db()->query('SELECT COUNT(*) FROM nguoi_dung')->fetchColumn();
+$adminTitle = 'Tổng quan quản trị';
+require __DIR__ . '/header.php';
+?><div class="d-flex justify-content-between align-items-center mb-4"><div><span class="eyebrow">Trà Vinh · Local Service Map</span><h1 class="page-title">Tổng quan</h1></div><a class="btn btn-primary" href="services/form.php">+ Thêm dịch vụ</a></div><div class="row g-3 mb-4"><?php foreach ([['Tổng số dịch vụ',$counts['total']??0],['Đã xuất bản',$counts['published']??0],['Bản nháp',$counts['draft']??0],['Ngừng hoạt động',$counts['inactive']??0],['Danh mục',$categoryCount],['Người dùng',$userCount]] as [$label,$value]): ?><div class="col-sm-6 col-xl-4"><div class="admin-card"><div class="text-secondary small"><?= e($label) ?></div><div class="admin-stat"><?= (int)$value ?></div></div></div><?php endforeach; ?></div><div class="admin-card"><h2 class="h5">Bắt đầu quản lý</h2><p class="text-secondary">Cập nhật danh mục và thông tin dịch vụ hiển thị trên bản đồ công khai.</p><a href="services/index.php" class="btn btn-outline-success">Quản lý dịch vụ</a> <a href="categories/index.php" class="btn btn-outline-secondary">Quản lý danh mục</a></div><?php require __DIR__ . '/footer.php'; ?>

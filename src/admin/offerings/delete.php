@@ -1,0 +1,2 @@
+<?php
+require_once __DIR__.'/../../includes/auth.php';if($_SERVER['REQUEST_METHOD']!=='POST'){http_response_code(405);exit;}verify_csrf();$id=filter_input(INPUT_POST,'id',FILTER_VALIDATE_INT)?:0;db()->prepare('DELETE FROM dich_vu_cung_cap WHERE id=:id')->execute([':id'=>$id]);$_SESSION['flash']=['type'=>'success','message'=>'Đã xóa mục dịch vụ.'];header('Location: index.php');exit;

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+  <title id="title">Minh họa nhóm cửa hàng tiện ích</title><desc id="desc">Hình minh họa túi mua sắm, không phải ảnh cửa hàng thật.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e9f4dc"/><stop offset="1" stop-color="#b8d78e"/></linearGradient></defs>
+  <rect width="1000" height="520" fill="url(#bg)"/><circle cx="790" cy="90" r="180" fill="#fff" opacity=".25"/>
+  <path d="M350 205h300l-25 225H375Z" fill="#fff" stroke="#547b3e" stroke-width="17" stroke-linejoin="round"/>
+  <path d="M420 211v-36a80 80 0 0 1 160 0v36" fill="none" stroke="#547b3e" stroke-width="18" stroke-linecap="round"/>
+  <path d="M447 309h106m-53-53v106" stroke="#87aa64" stroke-width="15" stroke-linecap="round"/>
+  <text x="54" y="458" fill="#3f6330" font-family="Arial,sans-serif" font-size="35" font-weight="700">CỬA HÀNG TIỆN ÍCH</text><text x="54" y="493" fill="#3f6330" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">ẢNH MINH HỌA · DỮ LIỆU DEMO</text>
+</svg>

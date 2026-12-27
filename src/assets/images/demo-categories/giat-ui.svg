@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+  <title id="title">Minh họa nhóm giặt ủi</title><desc id="desc">Hình minh họa máy giặt, không phải ảnh cơ sở thật.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e4f7fb"/><stop offset="1" stop-color="#9dd8df"/></linearGradient></defs>
+  <rect width="1000" height="520" fill="url(#bg)"/><circle cx="790" cy="90" r="180" fill="#fff" opacity=".25"/>
+  <rect x="360" y="105" width="300" height="330" rx="28" fill="#fff" stroke="#317d8b" stroke-width="17"/>
+  <path d="M385 159h250" stroke="#317d8b" stroke-width="14"/><circle cx="510" cy="292" r="93" fill="#c6edf0" stroke="#317d8b" stroke-width="15"/>
+  <path d="M445 300c34-60 92-60 126 0-34 47-92 47-126 0Z" fill="#77c5d0"/><circle cx="412" cy="133" r="10" fill="#edaa5b"/>
+  <text x="54" y="458" fill="#28616b" font-family="Arial,sans-serif" font-size="35" font-weight="700">GIẶT ỦI</text><text x="54" y="493" fill="#28616b" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">ẢNH MINH HỌA · DỮ LIỆU DEMO</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+  <title id="title">Minh họa nhóm sửa chữa</title><desc id="desc">Hình minh họa dụng cụ sửa chữa, không phải ảnh cơ sở thật.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e5f4ed"/><stop offset="1" stop-color="#9ed5bd"/></linearGradient></defs>
+  <rect width="1000" height="520" fill="url(#bg)"/><circle cx="790" cy="90" r="180" fill="#fff" opacity=".25"/>
+  <path d="M378 160a91 91 0 0 0 117 117L680 462l67-67-185-185a91 91 0 0 0-117-117l55 55-70 70Z" fill="#fff" stroke="#32765c" stroke-width="18" stroke-linejoin="round"/>
+  <circle cx="688" cy="426" r="21" fill="#79b999"/><path d="m640 385 65-65" stroke="#32765c" stroke-width="18" stroke-linecap="round"/>
+  <text x="54" y="458" fill="#285d49" font-family="Arial,sans-serif" font-size="35" font-weight="700">SỬA CHỮA</text><text x="54" y="493" fill="#285d49" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">ẢNH MINH HỌA · DỮ LIỆU DEMO</text>
+</svg>
